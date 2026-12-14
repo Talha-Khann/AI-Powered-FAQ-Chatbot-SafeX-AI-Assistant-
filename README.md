@@ -3,7 +3,7 @@
 
 An intelligent, domain-specific FAQ chatbot built with React, FastAPI, Sentence Transformers, and FAISS.
 
-## 🎯 Problem It Solves
+##  Problem It Solves
 
 Organizations receive hundreds of repetitive questions from customers about their services, pricing, processes, policies, and general information.
 
@@ -18,7 +18,7 @@ Handling these questions manually:
 
 Instead of searching for exact keywords, users can ask questions naturally and receive relevant answers from the organization's knowledge base.
 
-## 💡 Project Overview
+##  Project Overview
 
 SafeX AI Assistant is an AI-powered FAQ chatbot developed for [SafeX Solutions](https://safexsolutions.com/).
 
@@ -26,7 +26,7 @@ It uses Natural Language Processing (NLP) and semantic similarity search to unde
 
 The system also provides multiple chat sessions, persistent chat history, response caching, and a modern conversational interface.
 
-## ✨ Key Features
+##  Key Features
 
 - **Semantic Search:** Understands the meaning of questions instead of relying only on exact keyword matching.
 - **Fast Responses:** Uses FAISS vector similarity search and caching for efficient retrieval.
@@ -38,7 +38,7 @@ The system also provides multiple chat sessions, persistent chat history, respon
 - **Modern Chat Interface:** React-based UI with suggestions and a ChatGPT-style conversational experience.
 - **Persistent Sessions:** Uses browser LocalStorage to preserve chat sessions after refreshing the page.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Component | Technology |
 |---|---|
@@ -50,7 +50,7 @@ The system also provides multiple chat sessions, persistent chat history, respon
 | Programming Languages | Python, JavaScript |
 | API Communication | Fetch API |
 
-## ⚙️ How It Works
+##  How It Works
 
 The chatbot follows a semantic retrieval-based approach.
 
@@ -141,7 +141,7 @@ SafeX-AI-Assistant/
 
 *Note: Adjust the folder structure above according to your actual project directories.*
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -204,7 +204,7 @@ npm start
 
 *Note: The frontend start command may differ depending on the scripts configured in package.json. Use `npm run dev` if your project uses Vite.*
 
-## ⚡ Performance Optimization
+##  Performance Optimization
 
 The project incorporates several techniques to improve response speed:
 
@@ -213,14 +213,14 @@ The project incorporates several techniques to improve response speed:
 - MiniLM for lightweight text embedding generation.
 - Streaming output for a responsive chat experience.
 
-## ⚠️ Current Limitations
+##  Current Limitations
 
 - Responses are limited to the predefined organizational dataset.
 - The chatbot does not have real-time internet knowledge.
 - Answer accuracy depends on the quality and completeness of the knowledge base.
 - It does not currently use an LLM fallback for unmatched queries.
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Integrate an LLM fallback using OpenAI or other APIs.
 - Support PDF, DOCX, and website-based knowledge ingestion.
@@ -230,7 +230,7 @@ The project incorporates several techniques to improve response speed:
 - Add Docker-based deployment and cloud hosting.
 - Provide an easy knowledge-base management system for organizations.
 
-## 🎓 Learning Outcomes
+##  Learning Outcomes
 
 Through this project, I gained practical experience in:
 
@@ -242,7 +242,7 @@ Through this project, I gained practical experience in:
 - Managing persistent chat sessions using SQLite.
 - Optimizing AI response performance.
 
-## 👨‍💻 Developer
+##  Developer
 
 **Talha Khan**
 
